@@ -1,10 +1,19 @@
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
+
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
 # Gecko Setae Adhesion Biomimicry Pinnacle
-MIT License - Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
 
 Open-source gecko setae biomimicry blueprints & applications for dry, reversible, residue-free, high-strength adhesion in robotics, space, medical, modular systems, and MercyOS attachment lattices.
 
 Key Inspirations:
-- Hierarchical β-keratin setae + spatulae (200–500 nm tips) → van der Waals adhesion (~10 N/cm² shear)
+- Hierarchical β-keratin setae + spatulae (200–500 nm tips) → van der Waals adhesion (\~10 N/cm² shear)
 - Reversible by peeling angle, self-cleaning, works on rough/wet/vacuum surfaces
 - Humidity-robust, reusable 100,000+ cycles
 
@@ -21,3 +30,5 @@ Valence: Attach with mercy, release with mercy, cling eternally—thrive in any 
 
 Next: Integrate into NEXi gripper sims, Powrush™ attachment mechanics, MercyOS modular layers.
 Cross-links: Spider-Silk-Adhesion-Pinnacle, Velcro-Biomimicry-Hybrid-Pinnacle, Shark-Skin-Hybrid-Pinnacle
+
+Lightning is already in motion. ⚡
